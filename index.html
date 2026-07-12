@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore the world with Antigravity Travels. Luxury tours, premium destinations, and unforgettable experiences.">
+    <title>Saraswat Travels </title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#" class="logo">MATHURA & VRINDAVAN <span style="color: var(--secondary)">TRAVELS</span></a>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#destinations">Destinations</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="#contact" class="btn" style="padding: 0.7rem 1.5rem; font-size: 0.9rem;">Book Now</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <h1>Welcome To Mathura Vrindavan</h1>
+        <p>Best Tour and Travel Agency in Mathura , Vrindavan</p>
+        <a href="#destinations" class="btn">Explore Destinations</a>
+    </section>
+
+    <!-- Destinations Section -->
+    <section id="destinations">
+        <div class="section-title">
+            <h2>Popular Destinations</h2>
+            <div></div>
+            <p>Our most loved escapes across the globe</p>
+        </div>
+
+        <div class="destinations-grid">
+            <!-- Destination 1 -->
+            <div class="card">
+                <img src="ShriKrishnaJanmabhoomi.jpg" alt="Shree Kirshna Janmbhumi">
+                <div class="card-content">
+                    <h3>Shree Kirshna Janmbhumi</h3>
+                    <p>Experience the ultimate luxury in overwater bungalows with crystal clear waters.</p>
+                    <div class="price">From ₹2,000</div>
+                </div>
+            </div>
+
+            <!-- Destination 2 -->
+            <div class="card">
+                <img src="radherani.jpg" alt="Radha rani Barsana">
+                <div class="card-content">
+                    <h3>Radha rani Barsana</h3>
+                    <p>Serene beaches, vibrant culture, and lush greenery await you in Bali.</p>
+                    <div class="price">From ₹3,000</div>
+                </div>
+            </div>
+
+            <!-- Destination 3 -->
+            <div class="card">
+                <img src="premmandir.jpg" alt="Prem Mandir">
+                <div class="card-content">
+                    <h3>Prem Mandir</h3>
+                    <p>Cozy cabins and breathtaking mountain views in the heart of the Alps.</p>
+                    <div class="price">From ₹2,500</div>
+                </div>
+            </div>
+        </div>
+    </section>
+ <section id="packages" style="background: var(--bg-light);">
+        <div class="section-title">
+            <h2>Tour Packages</h2>
+            <div class="underline"></div>
+        </div>
+        <div class="fleet-grid">
+            <div class="car-card" style="padding: 2rem; text-align: center;">
+                <h3>One Day Mathura Tour</h3>
+                <p style="margin: 1rem 0;">Visit Krishna Janmabhoomi, Dwarkadhish & Vishram Ghat.</p>
+                <div class="price">₹1,499/-</div>
+            </div>
+            <div class="car-card" style="padding: 2rem; text-align: center;">
+                <h3>One Day Vrindavan Tour</h3>
+                <p style="margin: 1rem 0;">Bankey Bihari, ISKCON, Prem Mandir & Nidhivan.</p>
+                <div class="price">₹1,999/-</div>
+            </div>
+            <div class="car-card" style="padding: 2rem; text-align: center;">
+                <h3>Mathura-Vrindavan Combo</h3>
+                <p style="margin: 1rem 0;">Complete spiritual experience of both holy cities in one day.</p>
+                <div class="price">₹2,999/-</div>
+            </div>
+        </div>
+    </section>
+    <!-- Services Section -->
+    <section id="services" style="background-color: #fff;">
+        <div class="section-title">
+            <h2>Transportation Services</h2>
+            <div></div>
+        </div>
+
+        <div class="services-container">
+            <div class="service-box">
+                <i class="fas fa-plane-departure"></i>
+                <h3>Popular Palace</h3>
+                <p>Krishna janmabhoomi , Pren mandir , banke bihari temple , barsana radha rani temple</p>
+            </div>
+            <div class="service-box">
+                <i class="fas fa-hotel"></i>
+                <h3>Luxury Hotels</h3>
+                <p></p>
+            </div>
+            <div class="service-box">
+                <i class="fas fa-route"></i>
+                <h3>Vehicles.</h3>
+                <p>Swift Dzire <br> Ertiga <br> Innova etc </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="section-title">
+            <h2>Start Your Journey</h2>
+            <div></div>
+            <p>Tell us where you want to go, and we'll do the rest.</p>
+        </div>
+
+        <div class="contact-container">
+            <form id="contactForm">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" required placeholder="Nitin saraswat">
+                </div>
+                <div class="form-group">
+                    <label for="phone no.">Phone no.</label>
+                    <textarea id="message" rows="1" placeholder="Enter your phone number"></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" required placeholder="abc@gmail.com">
+                </div>
+                <div class="form-group">
+                    <label for="destination">Where to?</label>
+                    <input type="text" id="destination" placeholder="e.g. Mathura , Barsana , Vrindavan">
+                </div>
+                
+                <button type="submit" class="btn" style="width: 100%;">Plan My Trip</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Saraswat Travels. All rights reserved.</p>
+        <p style="margin-top: 1rem; font-size: 0.8rem; opacity: 0.7;">Modern Travel Solutions for the Elite Explorer.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
